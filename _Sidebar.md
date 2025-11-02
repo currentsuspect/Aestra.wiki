@@ -1,4 +1,4 @@
-# Sidebar (suggested GitHub Wiki sidebar or docs index)
+# Sidebar
 
 - Home
 - Getting Started
